@@ -20,10 +20,8 @@ jobs:
     steps:
       - name: Obter código
         uses: actions/checkout@v4
-      - name: Preparar e habilitar GitHub Pages
+      - name: Preparar GitHub Pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - name: Preparar ficheiros do site
         uses: actions/upload-pages-artifact@v3
         with:
